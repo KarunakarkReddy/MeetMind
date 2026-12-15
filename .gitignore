@@ -1,0 +1,42 @@
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+
+# Credentials and secrets
+secrets/
+*.pem
+*.key
+
+# AI models and caches
+.cache/
+huggingface_cache/
+chroma_db/
+*.pt
+*.pth
+*.onnx
+
+# Meeting recordings and private data
+recordings/
+uploads/
+*.mp3
+*.wav
+*.m4a
+*.mp4
+*.webm
+
+# Logs
+*.log
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db

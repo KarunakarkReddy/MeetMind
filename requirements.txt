@@ -1,0 +1,15 @@
+fastapi>=0.115
+uvicorn[standard]>=0.30
+streamlit>=1.40
+requests>=2.32
+pydantic-settings>=2.6
+sqlalchemy>=2.0
+faster-whisper>=1.1
+sentence-transformers>=3.3
+chromadb>=0.5
+ollama>=0.4
+google-api-python-client>=2.150
+google-auth-oauthlib>=1.2
+google-auth-httplib2>=0.2
+msal>=1.31
+pytest>=8.0
