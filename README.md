@@ -212,3 +212,35 @@ Example request:
 ## License
 
 MIT for this starter project. Third-party model and provider terms remain applicable.
+
+## 🤝 Contributions Welcome
+
+MeetMind is an ongoing open-source development initiative, and contributions from the developer community are welcome!
+
+The project is still under development, and there are several features, improvements and integrations yet to be completed.
+
+**Everyone is welcome to participate!**
+
+You can contribute by:
+
+- Implementing pending features and enhancements.
+- Identifying and fixing bugs or errors.
+- Improving existing code and application architecture.
+- Suggesting new AI-powered features.
+- Improving documentation and setup instructions.
+- Adding integrations with Google Meet, Zoom and Microsoft Teams.
+- Improving speaker diarization, transcription and RAG capabilities.
+
+### How to Contribute
+
+1. Fork this repository.
+2. Create a new branch for your changes.
+3. Implement your feature or bug fix.
+4. Test your changes.
+5. Submit a Pull Request with a clear description.
+
+Suggestions, bug reports, improvements and constructive feedback are always welcome!
+
+Let's build MeetMind together and make meeting intelligence more accessible using open-source AI technologies. 🚀
+
+**This project is a work in progress. Contributions that help move the project towards its goals are appreciated.**
